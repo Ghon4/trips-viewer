@@ -1,0 +1,120 @@
+{
+  "trips": [
+    {
+      "id": "1",
+      "status": "Proposal Sent",
+      "title": "Banff National Park Adventure",
+      "dates": {
+        "start": "16-01-2024",
+        "end": "20-01-2024"
+      },
+      "participants": [
+        { "name": "Emily Clarke", "avatar_url": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&h=100&fit=crop&crop=face" },
+        { "name": "Nina Müller", "avatar_url": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face" },
+        { "name": "Sofia Rossi", "avatar_url": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&h=100&fit=crop&crop=face" },
+        { "name": "Elena Petrova", "avatar_url": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop&crop=face" },
+        { "name": "Lars Jensen", "avatar_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" }
+      ],
+      "unfinished_tasks": 4,
+      "cover_image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "2",
+      "status": "Pending Approval",
+      "title": "Santorini Dream Escape",
+      "dates": {
+        "start": "16-01-2024",
+        "end": "20-01-2024"
+      },
+      "participants": [
+        { "name": "Lucas Martinez", "avatar_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" },
+        { "name": "Chloe Dubois", "avatar_url": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&h=100&fit=crop&crop=face" },
+        { "name": "Olivia Smith", "avatar_url": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face" },
+        { "name": "Daniel Kim", "avatar_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" }
+      ],
+      "unfinished_tasks": 4,
+      "cover_image": "https://images.unsplash.com/photo-1465156799763-2c087c332922?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "3",
+      "status": "Ready for travel",
+      "title": "Maldives Island Retreat",
+      "dates": {
+        "start": "16-01-2024",
+        "end": "20-01-2024"
+      },
+      "participants": [
+        { "name": "Liam Wong", "avatar_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" }
+      ],
+      "unfinished_tasks": 4,
+      "cover_image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "4",
+      "status": "Proposal Sent",
+      "title": "Paris Getaway",
+      "dates": {
+        "start": "16-01-2024",
+        "end": "20-01-2024"
+      },
+      "participants": [
+        { "name": "Amélie Laurent", "avatar_url": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop&crop=face" },
+        { "name": "Mateo Alvarez", "avatar_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" }
+      ],
+      "unfinished_tasks": 4,
+      "cover_image": "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "5",
+      "status": "Pending Approval",
+      "title": "Venice Canal Experience",
+      "dates": {
+        "start": "16-01-2024",
+        "end": "20-01-2024"
+      },
+      "participants": [
+        { "name": "Isabella Greco", "avatar_url": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&h=100&fit=crop&crop=face" },
+        { "name": "David Johnson", "avatar_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" },
+        { "name": "Mei Chen", "avatar_url": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face" },
+        { "name": "Hannah Becker", "avatar_url": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&h=100&fit=crop&crop=face" },
+        { "name": "Akira Sato", "avatar_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" }
+      ],
+      "unfinished_tasks": 4,
+      "cover_image": "https://images.unsplash.com/photo-1444065381814-865dc9da92c0?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "6",
+      "status": "Ready for travel",
+      "title": "Tokyo City Lights Tour",
+      "dates": {
+        "start": "16-01-2024",
+        "end": "20-01-2024"
+      },
+      "participants": [
+        { "name": "Haruto Tanaka", "avatar_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" },
+        { "name": "Maria Ivanova", "avatar_url": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&h=100&fit=crop&crop=face" },
+        { "name": "Lucas Brown", "avatar_url": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face" },
+        { "name": "Saanvi Patel", "avatar_url": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&h=100&fit=crop&crop=face" },
+        { "name": "William Wilson", "avatar_url": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop&crop=face" }
+      ],
+      "unfinished_tasks": 4,
+      "cover_image": "https://images.unsplash.com/photo-1462129487128-340e6b021fd7?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "7",
+      "status": "Pending Approval",
+      "title": "New York Urban Adventure",
+      "dates": {
+        "start": "16-01-2024",
+        "end": "20-01-2024"
+      },
+      "participants": [
+        { "name": "James Anderson", "avatar_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" },
+        { "name": "Sophia Lee", "avatar_url": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&h=100&fit=crop&crop=face" },
+        { "name": "Noah Davis", "avatar_url": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face" }
+      ],
+      "unfinished_tasks": 4,
+      "cover_image": "https://images.unsplash.com/photo-1454023492550-5696f8ff10e1?auto=format&fit=crop&w=800&q=80"
+    }
+  ]
+}
