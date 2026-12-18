@@ -10,7 +10,7 @@ The data comes from a bundled JSON file. There is no backend and nothing is save
 
 - Seven trips, one column on a phone and a grid from 768 px up.
 - A card carries the cover image, the title, the date range as "Jan 16 - Jan 20, 2024", a status badge, the participants' avatars with an overflow count, and the unfinished tasks.
-- Filter by status from the toolbar: All, Proposal Sent, Pending Approval, Ready for travel. The options are built from the statuses in the data, so a new one appears on its own.
+- Filter by status from the button beside the page title: All, Proposal Sent, Pending Approval, Ready for travel. The options are built from the statuses in the data, so a new one appears on its own.
 - The detail screen shows the duration, the participants, the tasks and the trip's information rows.
 - Loading, error and empty states, and a retry on the error state.
 

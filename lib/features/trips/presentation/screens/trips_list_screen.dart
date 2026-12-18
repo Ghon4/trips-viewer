@@ -31,9 +31,7 @@ class _TripsListScreenState extends ConsumerState<TripsListScreen> {
     
     return Scaffold(
       backgroundColor: AppColors.background,
-      appBar: AppBarWidget(
-        onFilterTap: _showFilterDialog,
-      ),
+      appBar: const AppBarWidget(),
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
